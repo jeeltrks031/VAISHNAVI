@@ -317,15 +317,14 @@ const Amenities: React.FC = () => {
   };
 
   return (
-    <section ref={sectionRef} className="py-12 px-4 bg-[#f8f7f4]">
+    <section ref={sectionRef} className="py-12 px-4 bg-[#f8f7f4]" id="amenities">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div
-          className={`text-center mb-10 transition-all duration-1000 ${
-            isVisible
+          className={`text-center mb-10 transition-all duration-1000 ${isVisible
               ? "opacity-100 translate-y-0"
               : "opacity-0 -translate-y-10"
-          }`}
+            }`}
         >
           <h2 className="text-3xl lg:text-[35px] font-normal text-[#D4AF37]">
             Luxurious Amenities
@@ -337,11 +336,10 @@ const Amenities: React.FC = () => {
             onClick={handlePrev}
             disabled={currentIndex === 0}
             aria-label="Previous amenities"
-            className={`absolute cursor-pointer left-0 md:-left-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 ${
-              currentIndex === 0
+            className={`absolute cursor-pointer left-0 md:-left-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 ${currentIndex === 0
                 ? "opacity-30 cursor-not-allowed"
                 : "opacity-100 hover:bg-amber-600 hover:text-white hover:scale-110 active:scale-95"
-            }`}
+              }`}
           >
             <ChevronLeft className="w-5 h-5 text-black" />
           </button>
@@ -356,9 +354,8 @@ const Amenities: React.FC = () => {
               ref={scrollContainerRef}
               className="flex transition-transform duration-500 ease-out"
               style={{
-                transform: `translateX(-${
-                  currentIndex * (100 / itemsToShow)
-                }%)`,
+                transform: `translateX(-${currentIndex * (100 / itemsToShow)
+                  }%)`,
               }}
             >
               {amenities.map((amenity, index) => (
@@ -370,9 +367,8 @@ const Amenities: React.FC = () => {
                   }}
                 >
                   <div
-                    className={`bg-white rounded-xl border-2 border-gray-200 p-6 hover:border-4 hover:border-white-800 hover:bg-black hover:bg-opacity-5 transition-all duration-300 group cursor-pointer h-full flex flex-col items-center justify-center ${
-                      isVisible ? "animate-scaleIn" : "opacity-0"
-                    }`}
+                    className={`bg-white rounded-xl border-2 border-gray-200 p-6 hover:border-4 hover:border-white-800 hover:bg-black hover:bg-opacity-5 transition-all duration-300 group cursor-pointer h-full flex flex-col items-center justify-center ${isVisible ? "animate-scaleIn" : "opacity-0"
+                      }`}
                     style={{
                       animationDelay: `${index * 0.1}s`,
                     }}
@@ -396,11 +392,10 @@ const Amenities: React.FC = () => {
             onClick={handleNext}
             disabled={currentIndex === maxIndex}
             aria-label="Next amenities"
-            className={`absolute cursor-pointer cursor-pointer right-0 md:-right-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 ${
-              currentIndex === maxIndex
+            className={`absolute cursor-pointer cursor-pointer right-0 md:-right-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 ${currentIndex === maxIndex
                 ? "opacity-30 cursor-not-allowed"
                 : "opacity-100 hover:bg-amber-600 hover:text-white hover:scale-110 active:scale-95"
-            }`}
+              }`}
           >
             <ChevronRight className="w-5 h-5 text-black" />
           </button>
@@ -412,11 +407,10 @@ const Amenities: React.FC = () => {
               key={index}
               onClick={() => setCurrentIndex(index)}
               aria-label={`Go to slide ${index + 1}`}
-              className={`transition-all duration-300 rounded-full ${
-                index === currentIndex
+              className={`transition-all duration-300 rounded-full ${index === currentIndex
                   ? "w-8 h-2 bg-amber-600"
                   : "w-2 h-2 bg-amber-300 hover:bg-amber-500"
-              }`}
+                }`}
             />
           ))}
         </div>

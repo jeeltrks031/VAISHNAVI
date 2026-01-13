@@ -6,7 +6,7 @@ import { Phone, MapPin } from "lucide-react";
 
 const Contact = () => {
   return (
-    <section className="relative w-full py-24 overflow-hidden">
+    <section className="relative w-full py-24 overflow-hidden" id="contact">
       <div
         className="absolute inset-0 bg-fixed"
         style={{
@@ -67,11 +67,11 @@ const Contact = () => {
             viewport={{ once: true }}
             className="bg-white p-10 flex flex-col justify-center gap-8"
           >
-            <Info icon={<Phone />} label="Call Us" value="+91 8280173183" />
+            <Info icon={<Phone />} label="Call Us" value="+91 9773069318" />
             <Info
               icon={<Phone size={22} />}
               label="Whatsapp Us"
-              value="+91 8280173183"
+              value="+91 9773069318"
             />
             <Info
               icon={<MapPin />}

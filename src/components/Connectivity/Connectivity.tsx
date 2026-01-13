@@ -5,7 +5,7 @@ import { MapPin } from "lucide-react";
 
 const Connectivity: React.FC = () => {
   return (
-    <section className="w-full bg-[#f4e6d6] py-20">
+    <section className="w-full bg-[#f4e6d6] py-20" id="connectivity">
       <div className="max-w-6xl mx-auto px-4">
         <h2 className="text-center text-3xl sm:text-4xl md:text-5xl font-serif text-[#b08a1e] mb-14">
           Premium Connectivity

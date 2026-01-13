@@ -17,7 +17,7 @@ const pricingData = [
 
 export default function Pricing() {
   return (
-    <section className="relative w-full py-24 px-4 bg-[#f8f7f4] overflow-hidden">
+    <section className="relative w-full py-24 px-4 bg-[#f8f7f4] overflow-hidden" id="price">
       <motion.h2
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}

@@ -116,7 +116,7 @@ export default function Floor() {
   };
 
   return (
-    <section className="py-15 px-8 bg-gradient-to-b from-amber-50 to-white overflow-hidden">
+    <section className="py-15 px-8 bg-gradient-to-b from-amber-50 to-white overflow-hidden" id="floorplan">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-15 animate-fadeIn">
@@ -131,13 +131,11 @@ export default function Floor() {
             {getVisibleSlides().map((slide, idx) => (
               <div
                 key={slide.id}
-                className={`transition-all duration-500 ease-out ${
-                  slide.position === 0
+                className={`transition-all duration-500 ease-out ${slide.position === 0
                     ? "scale-110 z-20 opacity-100"
                     : "scale-90 z-10 opacity-60"
-                } ${slide.position === -1 ? "-rotate-y-12" : ""} ${
-                  slide.position === 1 ? "rotate-y-12" : ""
-                }`}
+                  } ${slide.position === -1 ? "-rotate-y-12" : ""} ${slide.position === 1 ? "rotate-y-12" : ""
+                  }`}
                 onClick={() => {
                   if (slide.position !== 0) {
                     const newIndex =
@@ -232,11 +230,10 @@ export default function Floor() {
               key={index}
               onClick={() => goToSlide(index)}
               disabled={isAnimating}
-              className={`transition-all duration-300 rounded-full ${
-                index === currentIndex
+              className={`transition-all duration-300 rounded-full ${index === currentIndex
                   ? "w-8 h-2 bg-amber-600"
                   : "w-2 h-2 bg-amber-300 hover:bg-amber-500"
-              }`}
+                }`}
             />
           ))}
         </div>

@@ -78,13 +78,13 @@ const Gallery = () => {
 
   return (
     <section
+      id="gallery"
       ref={sectionRef}
       className="relative bg-black py-10 md:py-15 overflow-hidden"
     >
       <div
-        className={`text-center mb-16 transition-all duration-1000 ${
-          isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-        }`}
+        className={`text-center mb-16 transition-all duration-1000 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
       >
         <h2
           className="text-4xl lg:text-5xl font-serif"
@@ -105,13 +105,11 @@ const Gallery = () => {
               return (
                 <div
                   key={imageIndex}
-                  className={`relative transition-all duration-700 ease-out ${
-                    isCenter
-                      ? "w-full md:w-[50%] lg:w-[45%] h-full z-20 scale-100 opacity-100"
-                      : "w-[30%] md:w-[25%] h-[80%] z-10 scale-90 opacity-60 hidden md:block"
-                  } ${isLeft ? "md:-translate-x-8" : ""} ${
-                    isRight ? "md:translate-x-8" : ""
-                  }`}
+                  className={`relative transition-all duration-700 ease-out ${isCenter
+                    ? "w-full md:w-[50%] lg:w-[45%] h-full z-20 scale-100 opacity-100"
+                    : "w-[30%] md:w-[25%] h-[80%] z-10 scale-90 opacity-60 hidden md:block"
+                    } ${isLeft ? "md:-translate-x-8" : ""} ${isRight ? "md:translate-x-8" : ""
+                    }`}
                   style={{
                     animation:
                       isInView && isCenter
@@ -126,9 +124,8 @@ const Gallery = () => {
                       className="w-full h-full object-cover"
                     />
                     <div
-                      className={`absolute inset-0 transition-opacity duration-300 ${
-                        isCenter ? "bg-black/0" : "bg-black/40"
-                      }`}
+                      className={`absolute inset-0 transition-opacity duration-300 ${isCenter ? "bg-black/0" : "bg-black/40"
+                        }`}
                     ></div>
                   </div>
 
@@ -175,9 +172,8 @@ const Gallery = () => {
         </button>
 
         <div
-          className={`flex justify-center gap-3 mt-12 transition-all duration-1000 delay-700 ${
-            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          }`}
+          className={`flex justify-center gap-3 mt-12 transition-all duration-1000 delay-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
         >
           {galleryImages.map((_, index) => (
             <button
@@ -186,20 +182,18 @@ const Gallery = () => {
                 setIsAutoPlaying(false);
                 setCurrentIndex(index);
               }}
-              className={`transition-all duration-300 ${
-                index === currentIndex
-                  ? "w-12 h-2 bg-yellow-600"
-                  : "w-2 h-2 bg-white/30 hover:bg-white/50"
-              }`}
+              className={`transition-all duration-300 ${index === currentIndex
+                ? "w-12 h-2 bg-yellow-600"
+                : "w-2 h-2 bg-white/30 hover:bg-white/50"
+                }`}
             />
           ))}
         </div>
       </div>
 
       <div
-        className={`text-center mt-8 transition-all duration-1000 delay-800 ${
-          isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-        }`}
+        className={`text-center mt-8 transition-all duration-1000 delay-800 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
       >
         <p className="text-white/60 text-sm tracking-wider">
           {currentIndex + 1} / {galleryImages.length}

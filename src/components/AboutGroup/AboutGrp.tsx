@@ -3,7 +3,7 @@ import React from "react";
 const AboutGrp = () => {
   return (
     <>
-      <section className="py-12 px-4 bg-[#f8f7f4]">
+      <section className="py-12 px-4 bg-[#f8f7f4]" id="about">
         <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-10 transition-all duration-1000">
